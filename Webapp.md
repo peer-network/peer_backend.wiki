@@ -33,7 +33,6 @@ This page documents the Peer Network WebApp, built with a lightweight stack cent
 - ✅ Profile view and editing
 - ✅ Post creation and comments
 - ✅ Wallet balance display
-- ✅ Referral system on registration
 - ✅ Responsive UI across devices
 
 ---
@@ -44,6 +43,7 @@ This page documents the Peer Network WebApp, built with a lightweight stack cent
 - ❌ Real-time chat (messaging)
 - ❌ Push notifications
 - ❌ Full text search or filters
+- ❌ Referral system on registration
 
 ---
 
