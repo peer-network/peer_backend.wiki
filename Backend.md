@@ -12,7 +12,6 @@ This page explains the architecture, responsibilities, and integration points of
 | Framework     | Custom GraphQL Resolver Stack   |
 | DB            | PostgreSQL                      |
 | Auth          | JWT-based token authentication  |
-| Realtime      | WebSockets (for chat/messages)  |
 | Blockchain    | Solana (via solana_client repo) |
 
 ---
