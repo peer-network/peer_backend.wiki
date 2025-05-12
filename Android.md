@@ -110,7 +110,7 @@ peer_android_frontend/
 │   ├── domain/
 │   ├── remote/
 │   └── ui/
-
+``` 
 
 ## 📓 Related Pages
 
@@ -119,3 +119,4 @@ peer_android_frontend/
 - 🌐 [WebApp](./WebApp)
 - 🏠 [Home](./Home)
 - 📬 [GraphQL Schema Overview](./GraphQL-Schema-Overview)
+
