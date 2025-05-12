@@ -9,7 +9,7 @@ This page documents the iOS client for Peer Network, built natively with **Swift
 - Built with **SwiftUI** for a modern, declarative UI
 - Uses **Combine** for reactive state and data flow
 - Integrates with the backend via **Apollo GraphQL**
-- Supports authentication, profile, feed, wallet, and referrals
+- Supports authentication, profile, feed, wallet
 - Maintains a clean project structure separating core, tests, and networking logic
 
 ---
@@ -36,7 +36,6 @@ This page documents the iOS client for Peer Network, built natively with **Swift
 - ✅ Follow users
 - ✅ Wallet balance display
 - ✅ Token transfer functionality
-- ✅ Referral registration flow
 
 ---
 
@@ -44,24 +43,14 @@ This page documents the iOS client for Peer Network, built natively with **Swift
 
 - ❌ Push notifications
 - ❌ Real-time messaging (chat)
+- ❌ Referral registration flow
 
 ---
 
 ## 🆕 Release Notes
 
-### 📦 Version 1.2.0 (29 Apr 2025)
-- Links in post descriptions and comments are now highlighted and clickable
-- Refreshing post stats in Feed now works via pull-to-refresh (no restart needed)
-- Swipe through short videos endlessly
-- Text posts now support longer content with collapse/expand functionality
-- Loading skeleton views added across the app
-- Overall improvements and fixes
-
-### 📦 Version 1.1.0 (15 Apr 2025)
-- Animated splash screen
-- New placeholder views
-- Version history screen
-- Overall improvements and fixes
+- 📦 [iOS Version Update 1.2.0](./iOS-Version-Update-1.2.0)
+- 📦 [iOS Version Update 1.1.0](./iOS-Version-Update-1.1.0)
 
 ---
 
@@ -70,7 +59,6 @@ This page documents the iOS client for Peer Network, built natively with **Swift
 - GraphQL schema and type generation is managed in `ApolloGQL/`
 - Authentication tokens are stored securely in **Keychain**
 - GraphQL operations use Apollo’s strongly typed client
-- Referral tracking handled via `referralUuid` during registration
 - Custom payload logic is centralized in `PayloadModification/`
 
 ---
