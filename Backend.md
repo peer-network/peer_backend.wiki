@@ -6,13 +6,13 @@ This page explains the architecture, responsibilities, and integration points of
 
 ## 🛠️ Tech Stack
 
-| Layer         | Tech                            |
-|---------------|---------------------------------|
-| Language      | PHP 8.3                         |
-| Framework     | Custom GraphQL Resolver Stack   |
-| DB            | PostgreSQL                      |
-| Auth          | JWT-based token authentication  |
-| Blockchain    | Solana (via solana_client repo) |
+| Layer     | Tech                           |
+|-----------|--------------------------------|
+| Language  | PHP 8.3                        |
+| Framework | Custom GraphQL Resolver Stack  |
+| DB        | PostgreSQL                     |
+| Auth      | JWT-based token authentication |
+| Blockchain| Solana (via `solana_client`)   |
 
 ---
 
@@ -45,12 +45,12 @@ The backend provides a **GraphQL API** that enables all user-facing operations:
 
 ## 🔁 Integration Points
 
-| Integration        | Description                                         |
-|--------------------|-----------------------------------------------------|
-| **Mobile/Web Clients** | Consume the GraphQL API for all actions         |
-| **Blockchain (Solana)** | Used for token minting/burning and balances   |
-| **Referral System**    | Tracked through registration and user profile  |
-| **GraphQL Clients**    | Compatible with **Postman** (suggested), Altair, GraphiQL |
+| Integration        | Description                                      |
+|--------------------|--------------------------------------------------|
+| Mobile/Web Clients | Consume the GraphQL API for all actions          |
+| Blockchain (Solana)| Used for token minting/burning and balances      |
+| Referral System    | Tracked through registration and user profile    |
+| GraphQL Clients    | Compatible with **Postman** (suggested), Altair, GraphiQL |
 
 ---
 
@@ -77,7 +77,7 @@ Peer Network backend uses **automated testing** integrated with CI on every pull
 
 ## 📁 File Structure (Simplified)
 
-```bash
+```plaintext
 /src
   ├── schema.graphl             # Authenticated schema
   ├── schemaguest.graphl        # Guest schema
@@ -86,5 +86,26 @@ Peer Network backend uses **automated testing** integrated with CI on every pull
   ├── Models/                   # User, Post, Wallet models
   ├── Services/                 # Business logic (WalletService, etc.)
   ├── Helpers/                  # Shared logic: validation, tokens
+```
+## 📦 Versioning
 
+We follow a [semantic versioning strategy](./Versioning):
 
+- **MAJOR** — breaking architectural changes (e.g., token system redesign)
+- **MINOR** — new features (backend leads, frontends follow)
+- **PATCH** — local fixes that don’t require system-wide coordination
+
+See full [Backend Changelogs](./Backend-Version-Update-1.4.0).
+
+---
+
+## 📓 Related Pages
+
+- 🏠 [Home](./Home)
+- 📬 [GraphQL Schema Overview](./GraphQL-Schema-Overview)
+- 💻 [Clients](./Clients)
+  - 📱 [iOS](./IOS)
+  - 🤖 [Android](./Android)
+  - 🌐 [WebApp](./Webapp)
+- 🔁 [Versioning](./Versioning)
+- 📓 [Changelogs](./Backend-Version-Update-1.4.0)
