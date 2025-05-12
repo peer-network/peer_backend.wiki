@@ -34,7 +34,6 @@ The backend provides a **GraphQL API** that enables all user-facing operations:
 
 ### 💬 Messaging
 - Private and group chat management
-- Real-time messaging via WebSockets
 - Participant and chatroom control
 
 ### 🪙 Wallet & Rewards
