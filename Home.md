@@ -88,5 +88,5 @@ This documentation is for:
 
 ---
 
-📩 If you're contributing to any part of the project, make sure to read the [Versioning](./Versioning) strategy and check [GraphQL Schema Overview](./GraphQL-Schema-Overview) before integrating.
+📩 If you're contributing to any part of the project, make sure to read the Versionining strategy and check [GraphQL Schema Overview](./GraphQL-Schema-Overview) before integrating.
 
