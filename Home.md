@@ -74,7 +74,6 @@ Explore the technical structure and update history using the pages below:
   - 🤖 [Android](./Android)
   - 🌐 [WebApp](./WebApp)
 - 🔗 [Blockchain](./Blockchain) — token flow & Solana integration
-- 🔁 [Versioning](./Versioning) — release rules and sync policy
 - 📓 [Changelogs](./Backend-Version-Update-1.4.0) — backend update history
 
 ---
