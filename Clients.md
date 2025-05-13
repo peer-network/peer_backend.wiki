@@ -85,4 +85,3 @@ Use the platform-specific pages below for deeper setup and architecture info:
 - 🏠 [Home](./Home)
 - 🔧 [Backend](./Backend)
 - 📬 [GraphQL Schema Overview](./GraphQL-Schema-Overview)
-- 🔁 [Versioning](./Versioning)
