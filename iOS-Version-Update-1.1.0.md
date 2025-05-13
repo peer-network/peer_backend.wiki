@@ -23,8 +23,7 @@ This version introduced new UI animations and early polish features.
 
 ## 📓 Related Pages
 
-```markdown
-- 🍏 [iOS](./iOS)
+- 🍏 [iOS](./IOS)
 - 💻 [Clients](./Clients)
 - 🏠 [Home](./Home)
-``
+
