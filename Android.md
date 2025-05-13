@@ -45,7 +45,6 @@ This page documents the Android client for Peer Network, built in **Kotlin** wit
 - ❌ Push notifications
 - ❌ Token transfer from wallet
 
-🛠 These features are planned and supported by the backend — integration is in the roadmap.
 
 ---
 
