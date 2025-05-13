@@ -139,5 +139,4 @@ Extends user schema with moderation, analytics, and full user management functio
 ## 🔗 Related Pages
 
 - 🔧 [Backend](./Backend)
-- 🔁 [Versioning](./Versioning)
 - 📓 [Changelogs](./Backend-Version-Update-1.4.0)
