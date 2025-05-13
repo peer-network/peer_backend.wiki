@@ -4,7 +4,6 @@
 - 🔧 [Backend](Backend)
 - 📬 [GraphQL Schema Overview](GraphQL-Schema-Overview)
 - 🔗 [Blockchain](Blockchain)
-- 🔁 [Versioning](Versioning)
 
 ### 📓 Changelogs
 - 📦 [Backend 1.4.0](Backend-Version-Update-1.4.0)
@@ -16,5 +15,6 @@
 
 ### 💻 Clients
 - 🤖 [Android](Android)
-- �� [iOS](IOS)
+- 🍏 [iOS](IOS)
 - 🌐 [WebApp](Webapp)
+
