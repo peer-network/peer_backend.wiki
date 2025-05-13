@@ -35,7 +35,6 @@ This update introduced several UX enhancements and optimizations to improve usab
 
 ## 📓 Related Pages
 
-```markdown
 - 🍏 [iOS](./iOS)
 - 💻 [Clients](./Clients)
 - 🏠 [Home](./Home)
