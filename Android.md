@@ -35,7 +35,6 @@ This page documents the Android client for Peer Network, built in **Kotlin** wit
 - Content feed: create, read, comment on posts
 - Follow/block users
 - Wallet screen with balance and activity
-- Referral logic on registration
 
 ---
 
@@ -44,7 +43,7 @@ This page documents the Android client for Peer Network, built in **Kotlin** wit
 - ❌ Real-time messaging (chat system not integrated)
 - ❌ Push notifications
 - ❌ Token transfer from wallet
-
+- ❌ Referral logic on registration
 
 ---
 
