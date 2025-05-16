@@ -23,7 +23,6 @@ This page documents the Peer Network WebApp, built with a lightweight stack cent
 | API Communication   | GraphQL                  |
 | Backend Support     | PHP                      |
 | State Management    | LocalStorage             |
-| Offline Support     | Service Workers (PWA)    |
 
 ---
 
