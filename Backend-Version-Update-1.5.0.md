@@ -1,8 +1,3 @@
-[Markdown Live Preview](https://markdownlivepreview.com/)
-[Reset](https://markdownlivepreview.com/#)
-[Copy](https://markdownlivepreview.com/#)
-
-1234567891011121314151617181920212223242526272829303132333435363738394041
 # GraphQL Schema Update Log
 
 ## 1.4.0 → 1.5.0
@@ -13,48 +8,73 @@
 
 ### Changes in the Schema
 
+#### Modified Mutation: `verifyAccount`
 
-GraphQL Schema Update Log
-1.4.0 → 1.5.0
-Guest Schema Version 1.4.0 → Version 1.5.0
-Changes in the Schema
-Modified Mutation: verifyAccount
-Change: Return type changed from custom type verifyAccount to DefaultResponse.
+**Change:** Return type changed from custom type `verifyAccount` to `DefaultResponse`.
 
-Before:
-
+**Before:**
+```graphql
 verifyAccount(userid: ID!): verifyAccount!
-After:
+```
 
+**After:**
+```graphql
 verifyAccount(userid: ID!): DefaultResponse!
-Modified Mutation: requestPasswordReset
-Change: Return type changed from StandardResponse to DefaultResponse!.
+```
 
-Before:
+---
 
+#### Modified Mutation: `requestPasswordReset`
+
+**Change:** Return type changed from `StandardResponse` to `DefaultResponse!`.
+
+**Before:**
+```graphql
 requestPasswordReset(email: String!): StandardResponse
-After:
+```
 
+**After:**
+```graphql
 requestPasswordReset(email: String!): DefaultResponse!
-Modified Mutation: resetPassword
-Change: Return type changed from StandardResponse to DefaultResponse.
+```
 
-Before:
+---
 
+#### Modified Mutation: `resetPassword`
+
+**Change:** Return type changed from `StandardResponse` to `DefaultResponse`.
+
+**Before:**
+```graphql
 resetPassword(token: String!, password: String!): StandardResponse
-After:
+```
 
+**After:**
+```graphql
 resetPassword(token: String!, password: String!): DefaultResponse
-Modified Mutation: contactus
-Change: Return type changed from StandardResponse! to ContactusResponse!.
+```
 
-Before:
+---
 
+#### Modified Mutation: `contactus`
+
+**Change:** Return type changed from `StandardResponse!` to `ContactusResponse!`.
+
+**Before:**
+```graphql
 contactus(name: String!, email: String!, message: String!): StandardResponse!
-After:
+```
 
+**After:**
+```graphql
 contactus(name: String!, email: String!, message: String!): ContactusResponse!
-Added Type: ContactusResponsePayload
+```
+
+---
+
+#### Added Type: `ContactusResponsePayload`
+
+```graphql
 type ContactusResponsePayload {
   msgid: Decimal,
   email: String,
@@ -63,34 +83,48 @@ type ContactusResponsePayload {
   ip: String,
   createdat: String
 }
-Modified Type: ContactusResponse
-Change: Field affectedRows changed from type JSON to ContactusResponsePayload.
+```
 
-Before:
+---
 
+#### Modified Type: `ContactusResponse`
+
+**Change:** Field `affectedRows` changed from type `JSON` to `ContactusResponsePayload`.
+
+**Before:**
+```graphql
 type StandardResponse {
   status: String!
   ResponseCode: String
   affectedRows: JSON
 }
-After:
+```
 
+**After:**
+```graphql
 type ContactusResponse {
   status: String!
   ResponseCode: String
   affectedRows: ContactusResponsePayload
 }
-Added Input Field: referralUuid to RegistrationInput
-Before:
+```
 
+---
+
+#### Added Input Field: `referralUuid` to `RegistrationInput`
+
+**Before:**
+```graphql
 input RegistrationInput {
   email: String!
   password: String!
   username: String!
   pkey: String
 }
-After:
+```
 
+**After:**
+```graphql
 input RegistrationInput {
   email: String!
   password: String!
@@ -98,33 +132,61 @@ input RegistrationInput {
   pkey: String
   referralUuid: ID
 }
-User Schema Version 1.4.0 → Version 1.5.0
-Changes in the Schema
-Added Queries
+```
+
+---
+
+## User Schema Version 1.4.0 → Version 1.5.0
+
+### Changes in the Schema
+
+#### Added Queries
+
+```graphql
 getReferralInfo: ReferralInfoResponse!
 referralList(offset: Int, limit: Int): ReferralListResponse!
 getActionPrices: GetActionPricesResponse!
-Modified Query: listTodaysInteractions
-Change: Return type changed from StandardResponse! to ListTodaysInteractionsResponse!.
+```
 
-Before:
+---
 
+#### Modified Query: `listTodaysInteractions`
+
+**Change:** Return type changed from `StandardResponse!` to `ListTodaysInteractionsResponse!`.
+
+**Before:**
+```graphql
 listTodaysInteractions: StandardResponse!
-After:
+```
 
+**After:**
+```graphql
 listTodaysInteractions: ListTodaysInteractionsResponse!
-Modified Field in Type: Post
-Field Modified: tags
+```
 
-Change: From custom scalar TagList! to list of strings [String]!.
+---
 
-Before:
+#### Modified Field in Type: `Post`
 
+**Field Modified:** `tags`
+
+**Change:** From custom scalar `TagList!` to list of strings `[String]!`.
+
+**Before:**
+```graphql
 tags: TagList!
-After:
+```
 
+**After:**
+```graphql
 tags: [String]!
-Added Types
+```
+
+---
+
+### Added Types
+
+```graphql
 type ListTodaysInteractionsResponse {
   status: String!
   ResponseCode: String
@@ -343,3 +405,4 @@ type GetActionPricesResponse {
   ResponseCode: String!
   affectedRows: ActionPriceResult!
 }
+```
