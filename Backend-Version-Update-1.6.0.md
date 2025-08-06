@@ -5,7 +5,6 @@
 - **Referral verification**: Introduced new referral verification logic with validation and testing.
 - **Post feed sorting**: Personalized post feed based on friends and followers.
 - **Company account support**: Ability to register and manage company-type accounts.
-- **User roles**: Added role assignment during registration and referral flow.
 - **UserPreferences module**: Added model, mapper, builder, and full CRUD support.
 - **Content View Preferences**: Implemented feature and API to store/view post preferences.
 - **Postman integration**: Merged multiple collections and added support for 001/002/003 flow in Newman.
