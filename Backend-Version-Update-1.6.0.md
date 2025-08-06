@@ -30,3 +30,21 @@
 | **Field Add** | `HelloResponse` → `companyAccountId: ID` | admin_schema.graphl, bridge_schema.graphl, schema.graphl, schemaguest.graphl |
 | **Field Add** | `UserInfo` → `userPreferences: UserPreferences` | admin_schema.graphl, schema.graphl |
 | **Input Change** | `RegistrationInput.referralUuid` → now **required** (`ID!`) | schemaguest.graphl |
+
+
+# Database Changelog
+
+| Change Type | Name / Details | File |
+|-------------|----------------|------|
+| **New Table** | `transactions` | 20250723000000_transactions_table.sql |
+| **Column** | `transactionid UUID PRIMARY KEY` | 20250723000000_transactions_table.sql |
+| **Column** | `transuniqueid UUID NOT NULL` | 20250723000000_transactions_table.sql |
+| **Column** | `transactiontype VARCHAR(255) DEFAULT NULL` | 20250723000000_transactions_table.sql |
+| **Column** | `senderid UUID DEFAULT NULL` → **FK** to `users(uid)` | 20250723000000_transactions_table.sql |
+| **Column** | `recipientid UUID DEFAULT NULL` → **FK** to `users(uid)` | 20250723000000_transactions_table.sql |
+| **Column** | `tokenamount VARCHAR(255) DEFAULT 0 NOT NULL` | 20250723000000_transactions_table.sql |
+| **Column** | `transferaction VARCHAR(255) DEFAULT NULL` | 20250723000000_transactions_table.sql |
+| **Column** | `message VARCHAR(255) DEFAULT NULL` | 20250723000000_transactions_table.sql |
+| **Column** | `createdat TIMESTAMP WITHOUT TIME ZONE DEFAULT CURRENT_TIMESTAMP NOT NULL` | 20250723000000_transactions_table.sql |
+| **Constraint** | `fk_senderid` → Foreign key to `users(uid)` | 20250723000000_transactions_table.sql |
+| **Constraint** | `fk_recipientid` → Foreign key to `users(uid)` | 20250723000000_transactions_table.sql |
