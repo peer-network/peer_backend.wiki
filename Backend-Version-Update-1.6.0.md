@@ -1,5 +1,62 @@
 ## 1.5.0 → 1.6.0
 
+# 🚀 Features
+- **Video thumbnails support**: Added manual upload and auto-generation if not provided.
+- **Referral verification**: Introduced new referral verification logic with validation and testing.
+- **Post feed sorting**: Personalized post feed based on friends and followers.
+- **Company account support**: Ability to register and manage company-type accounts.
+- **User roles**: Added role assignment during registration and referral flow.
+- **UserPreferences module**: Added model, mapper, builder, and full CRUD support.
+- **Content View Preferences**: Implemented feature and API to store/view post preferences.
+- **Postman integration**: Merged multiple collections and added support for 001/002/003 flow in Newman.
+- **GraphQL schema improvements**: Added new types, migrations, and schema updates.
+- **GQL Builder API**: New flexible API for GraphQL schema construction.
+- **SQL migrations**: Added new fields, renamed existing ones, updated data types.
+- **Local CI setup**: Introduced Dockerfile, Makefile, override and environment files.
+- **Global constants config**.
+- **WebM format support**.
+- **Transaction history**.
+- **GraphQL schema builder improvements**.
+- **Increased file upload limits**.
+
+# 🐛 Bug Fixes
+- Fixed response code returned when there are no posts.
+- Fixed GraphQL errors in referral verification.
+- Resolved duplicate `UserInfo` creation on registration.
+- Fixed invalid `user-info` GraphQL types and schema mismatches.
+- Removed unused fee import and deprecated commission logic.
+- Fixed bad validation logic in `contentFilterService`.
+- Tag validation patterns.
+- Base64 and MIME-type issues.
+- Audio upload bugs for WebM/Ogg formats.
+
+# 🧪 Tests & QA
+- Added tests for:
+  - List posts
+  - Referral verification (incl. string edge-cases)
+  - `forMe` filter
+  - `UserPreferences`
+  - Content View Preferences
+- Postman collections updated and grouped (001/002/003).
+- SQL change detection job added for CI notification system.
+
+# 🧹 Refactoring
+- Fixed 49+ PHPStan issues across services and mappers.
+- Cleaned up UUID logic, response codes, and GraphQL parameter types.
+- Renamed SQL fields and updated migration structure.
+- Removed debug code and temporary fallback logic.
+- Replaced all hardcoded validation limits with `ConstantsConfig` and resolved conflicts in constant files.
+
+# 🔧 DevOps / CI / Infrastructure
+- Added full support for local CI: Dockerfiles, Makefile, override configs.
+- Combined and renamed Postman collections (001, 002, 003).
+- Synced YAML and JSON files for CI / Newman compatibility.
+- Removed legacy import scripts and renamed validation jobs.
+- Improved Composer install stability.
+- Updated staging URLs.
+- Cleaned up Newman Discord notifications.
+
+
 # GraphQL API Schema Changelog
 
 | Change Type | Name / Details | File |
