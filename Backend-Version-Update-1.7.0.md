@@ -84,3 +84,19 @@
 * Postman collections fully automated in CI.
 * Automatic validation for media resolution.
 * Tests for token transfer, eligibility expiry, and guest endpoints.
+
+
+# GraphQL API Schema Changelog
+
+| Change Type | Name / Details | File |
+|-------------|----------------|------|
+| **New Query** | `getTransactionHistory(type, direction, start_date, end_date, limit, offset, sort): TransactionResponse!` | admin_schema.graphl, schema.graphl |
+| **New Query** | `guestListPost(postid: ID!): PostResponse!` | schemaguest.graphl |
+| **New Mutation** | `updateUserPreferences(userPreferences: UserPreferencesInput): UserPreferencesResponse!` | admin_schema.graphl, schema.graphl |
+| **New Mutation** | `resolveTransferV2(recipient: ID!, numberoftokens: Decimal!, message: String): TransferTokenResponse!` | admin_schema.graphl, schema.graphl |
+| **Deprecated Mutation** | `resolveTransfer(recipient: ID!, numberoftokens: Int!): DefaultResponse!` – use `resolveTransferV2` | admin_schema.graphl, schema.graphl |
+| **New Enum** | `TokenMovementFilterType { TRANSACTION, AIRDROP, MINT, PAYMENT, BURN }` | admin_schema.graphl, schema.graphl |
+| **Refactor** | `Userinfo` → `BasicUserInfo` | admin_schema.graphl, schema.graphl |
+| **Field Add** | `HelloResponse` → `companyAccountId: ID` | admin_schema.graphl, bridge_schema.graphl, schema.graphl, schemaguest.graphl |
+| **Field Add** | `Post.url: String!` | admin_schema.graphl, schemaguest.graphl, schema.graphl |
+
