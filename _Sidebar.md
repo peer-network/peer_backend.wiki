@@ -6,6 +6,7 @@
 - 🔗 [Blockchain](Blockchain)
 
 ### 📓 Changelogs
+- 📦 [Backend 1.8.0](Backend-Version-Update-1.8.0)
 - 📦 [Backend 1.7.0](Backend-Version-Update-1.7.0)
 - 📦 [Backend 1.6.0](Backend-Version-Update-1.6.0)
 - 📦 [Backend 1.5.0](Backend-Version-Update-1.5.0)
